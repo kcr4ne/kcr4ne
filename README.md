@@ -21,18 +21,9 @@ I am a student at **Dukyoung High School**, majoring in **Information Security S
 | Category / 분류 | Details / 내용 |
 | :--- | :--- |
 | **Team / 팀** | 『NiceTop』 |
-| **School / 학교** | Dukyoung High School (Republic of Korea) |
-| **Major / 학과** | Information Security Software |
-| **Club / 동아리** | make@infosec |
-<br>
-
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kcr4ne&show_icons=true&theme=highcontrast" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kcr4ne&layout=compact&theme=highcontrast" height="160"/>
-</div>
+| **School / 학교** | 덕영고등학교 |
+| **Major / 학과** | 정보보안소프트웨어 |
+| **Club / 동아리** | MAKE@InfoSec |
 <br>
 
 ---
@@ -45,7 +36,7 @@ I am sharpening my skills by learning these areas:
 | Category / 분류 | Fields / 세부 분야 |
 | :--- | :--- |
 | **System Hacking** | System Hacking, Expert Level, Embedded Hacking, Linux Kernel Exploit |
-| **Web Hacking** | Web Hacking |
+| **Web Hacking** | Web Hacking, XSS, PHP Wrapper |
 | **Languages** | Assembly, Python, C |
 <br>
 
